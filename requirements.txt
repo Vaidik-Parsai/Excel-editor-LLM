@@ -1,0 +1,11 @@
+streamlit 
+pandas
+google.generativeai
+zipfile
+traceback 
+docker
+uuid
+numpy
+os
+shutil
+
