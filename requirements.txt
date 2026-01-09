@@ -1,11 +1,6 @@
-streamlit 
-pandas
-google.generativeai
-zipfile
-traceback 
-docker
-uuid
-numpy
-os
-shutil
-
+streamlit
+polars>=1.0.0
+python-calamine
+pyarrow
+google-generativeai
+openpyxl
