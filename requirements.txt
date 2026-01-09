@@ -4,3 +4,4 @@ python-calamine
 pyarrow
 google-generativeai
 openpyxl
+fastexcel
